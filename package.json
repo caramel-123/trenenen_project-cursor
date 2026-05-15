@@ -1,0 +1,13 @@
+{
+  "name": "train-arrival-alert",
+  "private": true,
+  "version": "1.0.0",
+  "description": "NPM script proxy for Android Gradle commands",
+  "scripts": {
+    "dev": "node scripts/gradle-runner.mjs installDebug",
+    "android": "node scripts/gradle-runner.mjs installDebug",
+    "build": "node scripts/gradle-runner.mjs assembleDebug",
+    "test": "node scripts/gradle-runner.mjs test",
+    "clean": "node scripts/gradle-runner.mjs clean"
+  }
+}
