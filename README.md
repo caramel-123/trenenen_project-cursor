@@ -2,6 +2,10 @@
 
 An Android app that monitors your commute on the Philippine LRT/MRT lines and announces your stop out loud as you arrive, so you don't miss it.
 
+## Origin
+
+Built during [Cursor Manila: Hack Sprint](https://www.google.com/maps/search/?api=1&query=Arthaland%20Century%20Pacific%20Tower&query_place_id=ChIJuf6J_yrJlzMRDnd-K2NLKZU), a hands-on build night held Friday, May 15 at Arthaland Century Pacific Tower, Taguig, Metro Manila.
+
 ## How it works
 
 1. Pick your destination station from the LRT-1/LRT-2/MRT-3 station list.
